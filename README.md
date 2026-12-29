@@ -10,12 +10,6 @@ working normally on the other.
 ## Screenshot
 <img width="402" height="407" alt="image" src="https://github.com/user-attachments/assets/f250db2f-b325-4183-9c17-badef540a91a" />
 
-<p align="center">
-  <img src="./assets/screenshot-zoom.png" alt="Screen Zoom live view" width="720" />
-</p>
-
-*Optional: Settings window ya locked zoom pointer ka screenshot yahan neeche add kar sakte ho.*
-
 ## Features
 
 - Live zoom of the whole monitor under the mouse (no lens window)
