@@ -1,4 +1,4 @@
-<img width="300" height="300" alt="screen-zoom-logo" src="https://github.com/user-attachments/assets/d4d9274c-cf3c-4917-bfd7-03b7d42c175d" />
+<img width="200" height="200" alt="screen-zoom-logo" src="https://github.com/user-attachments/assets/d4d9274c-cf3c-4917-bfd7-03b7d42c175d" />
 
 # Screen Zoom
 
