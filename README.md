@@ -1,4 +1,5 @@
-<img width="512" height="512" alt="screen-zoom-logo" src="https://github.com/user-attachments/assets/d4d9274c-cf3c-4917-bfd7-03b7d42c175d" />
+<img width="300" height="300" alt="screen-zoom-logo" src="https://github.com/user-attachments/assets/d4d9274c-cf3c-4917-bfd7-03b7d42c175d" />
+
 # Screen Zoom
 
 Live screen zoom for Windows that works separately on every monitor. Zoom one screen and keep
